@@ -46,7 +46,7 @@ Necesitas dos cosas: **Decent Sampler** (el programa, gratuito) y la **carpeta d
 
 ## Tus combinaciones (todos los sistemas)
 
-1. Abre el **[editor de combinaciones](https://USUARIO.github.io/organo-persei/)**.
+1. Abre el **[editor de combinaciones](https://ensamble-persei.github.io/organo-persei/)**.
 2. Arma las 12 combinaciones, ponle nombre al proyecto, elige la versión (*Universal* o *Lista propia de temperamentos*) y toca **Descargar proyecto (.zip)**.
 3. Descomprime ese zip. Pon sus dos elementos dentro de la carpeta `Órgano Persei Universal`, junto a los presets de fábrica:
    - el archivo `.dspreset`;
